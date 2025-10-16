@@ -1,0 +1,174 @@
+/* 🌟 Main Container */
+.food-display {
+  padding: 2rem 5%;
+  background-color: #f8f9fb;
+  text-align: center;
+}
+
+.food-display h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* 🧱 Grid Layout for Food Items */
+.food-display-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* 🍽️ Individual Food Card */
+.food-item {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.food-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* 🖼️ Image Styling */
+.food-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+/* 🍴 Food Name & Price */
+.food-name {
+  font-weight: 600;
+  color: #222;
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.food-price {
+  color: #007b5e;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+/* ➕ Counter / Add Button Section */
+.counter-container {
+  margin-top: 0.8rem;
+  display: flex;
+  justify-content: center;
+}
+
+/* “Add” Button */
+.add-btn {
+  background-color: #007b5e;
+  color: #fff;
+  border: none;
+  padding: 0.45rem 1.4rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #009e74;
+  transform: scale(1.05);
+}
+
+/* Counter Buttons (– and +) */
+.counter {
+  display: flex;
+  align-items: center;
+  background-color: #f3f3f3;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+.counter button {
+  background-color: #007b5e;
+  color: #fff;
+  border: none;
+  width: 35px;
+  height: 35px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.counter button:hover {
+  background-color: #009e74;
+}
+
+.counter span {
+  width: 40px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* 📱 Responsive Food Display Section for Mobile Devices */
+@media (max-width: 768px) {
+
+  .food-display {
+    padding: 1.5rem 4%;
+  }
+
+  .food-display h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .food-display-list {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+
+  .food-item {
+    padding: 0.8rem;
+    border-radius: 12px;
+  }
+
+  .food-item img {
+    height: 120px;
+    border-radius: 10px;
+  }
+
+  .food-name {
+    font-size: 1rem;
+  }
+
+  .food-price {
+    font-size: 0.9rem;
+  }
+
+  .add-btn {
+    font-size: 0.85rem;
+    padding: 0.4rem 1.2rem;
+  }
+
+  .counter button {
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+  }
+
+  .counter span {
+    width: 35px;
+    font-size: 0.9rem;
+  }
+}
+
+
+

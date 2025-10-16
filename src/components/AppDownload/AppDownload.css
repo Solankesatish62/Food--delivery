@@ -1,0 +1,82 @@
+/* .app-download{
+    margin: auto auto;
+    font-size: max(3vw,20px);
+    text-align: center;
+    font-weight: 500;
+}
+.app-download-platforms{
+    display: flex;
+    justify-content: center;
+    gap: max(2vw,10px);
+    margin-top: 40px;
+}
+.app-download-platforms img{
+    width: max(30vw,120px);
+    cursor: pointer;
+    max-width: 180px;
+    transition: 0.5s;
+    margin-bottom: 10px;
+}
+.app-download-platforms img:hover{
+    transform: scale(1.05);
+    width: max(30vw,120px);
+    max-width: 180px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+ */
+/* Default styles for larger screens */
+.app-download {
+    margin: auto auto;
+    font-size: max(3vw, 20px);
+    text-align: center;
+    font-weight: 500;
+}
+
+.app-download-platforms {
+    display: flex;
+    justify-content: center;
+    gap: max(2vw, 10px);
+    margin-top: 40px;
+}
+
+.app-download-platforms img {
+    width: max(30vw, 120px);
+    cursor: pointer;
+    max-width: 180px;
+    transition: 0.5s;
+    margin-bottom: 10px;
+}
+
+.app-download-platforms img:hover {
+    transform: scale(1.05);
+}
+
+/* Media Query for Mobile Phones (screens up to 768px wide) */
+@media (max-width: 768px) {
+    .app-download {
+        /* Adjust font size for smaller screens if needed, though max() is already responsive */
+        font-size: max(5vw, 22px); 
+    }
+
+    .app-download-platforms {
+        /* Stack the platform images vertically on smaller screens */
+        flex-direction: column;
+        align-items: center;
+        gap: 20px; /* Adjust gap for vertical layout */
+        margin-top: 30px;
+    }
+
+    .app-download-platforms img {
+        /* Make images wider on mobile for better visibility */
+        width: 60vw; 
+        max-width: 220px; /* Increase max-width slightly */
+    }
+
+    /* The :hover pseudo-class has no effect on most touch devices, */
+    /* so no changes are needed here, but it won't cause harm. */
+    .app-download-platforms img:hover {
+        transform: none; /* Optionally disable hover effect on mobile */
+    }
+}
